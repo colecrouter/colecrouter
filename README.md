@@ -20,6 +20,16 @@ I specialize in fullstack web applications and websites.
 - Open source & integrates with other apps
 - YC backed
 
+### [WIP] [Perilune](https://github.com/colecrouter/perilune)
+<img src="/img/perilune-login.png" alt="Perilune sign-in screen in dark mode" height="200">
+
+A self-hosted dashboard for Klipper 3D printers, built for desktop and mobile. Currently in early alpha.
+
+- 🖨️ Monitor prints, control your printer, and upload jobs from your slicer
+- 📹 Check on prints with live camera feeds and snapshots
+- 🛠️ Walk through calibration with guided workflows
+- 🔑 Sign in with passkeys and get print updates via push notifications
+
 ### [WIP] [Steam Vault](https://steamvault.info/user/76561198058776501) ([Repository](https://github.com/colecrouter/rarest-achievement))
 <img src="https://github.com/user-attachments/assets/b1fc2f4d-cca3-4761-8c70-4f08f095cc7c" alt="steam vault" height="200">
 
