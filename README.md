@@ -21,7 +21,7 @@ I specialize in fullstack web applications and websites.
 - YC backed
 
 ### [WIP] [Perilune](https://github.com/colecrouter/perilune)
-<img src="/img/perilune-login.png" alt="Perilune sign-in screen in dark mode" height="200">
+![Perilune sign-in screen in dark mode](img/perilune-login.png)
 
 A self-hosted dashboard for Klipper 3D printers, built for desktop and mobile. Currently in early alpha.
 
