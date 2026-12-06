@@ -5,7 +5,7 @@ I specialize in fullstack web applications and websites.
 ## Check out some projects I'm involved with
 
 ### [Stardew Valley save editor](https://colecrouter.github.io/stardew-save-editor/) ([Repository](https://github.com/colecrouter/stardew-save-editor))
-![Stardew Valley Save Editor showing a sample farm's inventory, equipment, and chests](img/sdv.png)
+![Stardew Valley Save Editor showing a sample farm in the Locations map](img/sdv.png)
 
 - 🏆 2000+ visits per day
 - 🌐 Works on all platforms
